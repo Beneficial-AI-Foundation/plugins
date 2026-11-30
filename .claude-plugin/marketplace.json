@@ -12,8 +12,8 @@
         "source": "git-subdir",
         "url": "https://github.com/Beneficial-AI-Foundation/formal-verification-skills.git",
         "path": "./plugins/fvs",
-        "ref": "v2.3.12",
-        "sha": "91f72df080d82c3b93a7a01e0352406295e69440"
+        "ref": "v3.0.0",
+        "sha": "f7c4a00acef2787aeb8f424e93245a46db887409"
       },
       "description": "Formal verification workflows for Lean 4, including Rust extraction through Aeneas and paper or cryptography formalisation.",
       "author": {
